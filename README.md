@@ -25,35 +25,34 @@ To get a local copy up and running, follow these simple steps:
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/iceyisaak/reactjs-simple-counter.git](https://github.com/iceyisaak/reactjs-simple-counter.git)
+    git clone [https://github.com/iceyisaak/reactjs-simple-counter.git](https://github.com/iceyisaak/reactjs-simple-counter.git)
 
-```
+    ```
 
 2. **Navigate into the project directory:**
-```bash
-cd reactjs-simple-counter
+    ```bash
+    cd reactjs-simple-counter
 
-```
+    ```
 
 
 3. **Install dependencies:**
-```bash
-npm install
+    ```bash
+    npm install
 
-```
+    ```
 
 
 4. **Start the development server:**
-```bash
-npm start
+    ```bash
+    npm start
 
-```
+    ```
 
 
 The app will run at `http://localhost:3000`.
 
 
-```
 
 ## 📝 Available Scripts
 
@@ -83,5 +82,3 @@ Contributions are what make the open-source community such an amazing place to l
 
 ```
 
-
-```
